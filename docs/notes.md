@@ -39,6 +39,18 @@ against the original: 40 million blocks of memory, 4 million numbers, 217,000 na
 9 million capital look-ups, all without a mistake. Loading a save, and loading a second one in the same
 sitting, worked too.
 
+## The trackpad controls
+
+They were tested in a hidden copy of the game with made-up gestures, and then played by hand.
+
+- A slide of two fingers moves the map as far as the fingers move, to within a point or two. After a
+  pinch, the spot under the pointer is still there.
+- About 2,500 random gestures, clicks and keys caused no crash and no strange jump of the map. The last
+  of these runs had the clock at top speed, for nine months of game time.
+- They cost no speed that could be measured: 6.7 to 7.3 game days per second with them and 6.3 to 6.9
+  without, in short runs from a save of January 1835.
+- They work with GFM and without mods.
+
 ## Why Mach9 is faster
 
 Victoria II does nearly all its work on one thread. Under Rosetta, a profile showed about 81% of

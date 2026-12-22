@@ -777,6 +777,8 @@ static void faster_memory(void)
     }
 }
 
+#include "trackpad.c"
+
 static BOOL on(const char *name)                    /* unless the variable is set to 0 */
 {
     char value[8];
@@ -798,5 +800,6 @@ BOOL WINAPI DllMain(HANDLE self, u32 reason, void *reserved)
         faster_routines();
         faster_capital();
     }
+    if (on("VIC2_TRACKPAD")) trackpad();
     return 1;
 }

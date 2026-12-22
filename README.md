@@ -7,8 +7,8 @@ version of Steam, and the scripts that tie them together.
 ![The Game Shelf window: a large picture of the selected game with a Play button, and a row of game covers below it](docs/game-shelf.jpg)
 
 It began as a way to play **Victoria II** with the **Greater Flavor Mod** (GFM), and that is the game
-it is tuned for and tested with most. It includes a helper that makes Victoria II faster and keeps it
-from slowing down so much in a long sitting.
+it is tuned for and tested with most. It includes a helper that makes Victoria II faster, keeps it from
+slowing down so much in a long sitting, and makes it comfortable to play on a trackpad.
 
 ## Who made this
 
@@ -28,6 +28,22 @@ Victoria II with GFM, the 1836 Grand Campaign at top speed:
 
 After 16 game years in one sitting, the Fast engine alone was down to 4.1 days per second. With the
 helper it still did 5.6. [docs/notes.md](docs/notes.md) has all measurements and what they mean.
+
+## Playing Victoria II on a trackpad
+
+With the helper, the game understands a Mac trackpad:
+
+| Gesture or key | What it does |
+|---|---|
+| **Slide two fingers** | Moves the map, or scrolls the list under the pointer |
+| **Pinch** | Zooms the map around the pointer |
+| **Tap Control** | Right-click, for example to send the selected armies somewhere |
+| **Hold Option and move the pointer** | Draws a box around armies or drags a slider, without pressing |
+| **=** | Speeds the game up, like +, which needs Shift on most keyboards |
+
+A click that slips a little still counts as a click, and brushing the edge of the screen no longer moves
+the map. The wheel of a mouse zooms as before. The [helper's page](tools/faster-victoria/README.md) has
+the details, and says how to turn this off.
 
 ## What you need
 
@@ -125,15 +141,17 @@ For Steam and Victoria II, go on with the next two parts.
      tar -xOf "game/Victoria 2/dx/Mar2009_d3dx9_41_x86.cab" d3dx9_41.dll > "$D/d3dx9_41.dll"
    done
    ```
-3. **The speed-up helper** (recommended). The start scripts turn it on when it is there:
+3. **The helper** (recommended), for more speed and the trackpad controls. The start scripts turn it on
+   when it is there:
    ```
    tools/faster-victoria/build.sh
    D=prefix-mach9/drive_c/windows/syswow64
    mv "$D/winmm.dll" "$D/winmm_orig.dll"
-   cp tools/faster-victoria/winmm.dll "$D/winmm.dll"
+   cp tools/faster-victoria/winmm.dll tools/faster-victoria/trackpad.so "$D/"
    ```
    It works in memory only and changes no game or mod file.
-   [Its own page](tools/faster-victoria/README.md) explains what it does and how to switch it off.
+   [Its own page](tools/faster-victoria/README.md) explains what it does and how to switch it off. If
+   you already have an older version of the helper, leave out the line with `mv`.
 4. **GFM's loading screens.** They are stored in a way that takes minutes to load on the Compatible
    engine. This keeps the originals in `backups` and converts them:
    ```

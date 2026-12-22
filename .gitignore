@@ -1,5 +1,6 @@
 # Never commit game files or art, Microsoft DLLs, Wine engines, prefixes, saves or downloads
 *.dll
+*.so
 *.obj
 __pycache__/
 *.dds
