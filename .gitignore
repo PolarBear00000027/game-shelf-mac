@@ -1,0 +1,26 @@
+# Never commit game files or art, Microsoft DLLs, Wine engines, prefixes, saves or downloads
+*.dll
+*.obj
+__pycache__/
+*.dds
+*.exe
+*.tar.xz
+*.tar.gz
+game/
+prefix*/
+wine*/
+downloads/
+build/
+backups/
+logs/
+.DS_Store
+*.msi
+*.jpg
+*.png
+*.icns
+*.app/
+# Holds paths from the Mac it is on
+library.json
+library-unreadable.json
+# The picture in the README
+!docs/*.jpg

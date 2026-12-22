@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.vic2wine.gameshelf</string>
+<key>CFBundleName</key><string>Game Shelf</string>
+<key>CFBundleDisplayName</key><string>Game Shelf</string>
+<key>CFBundleExecutable</key><string>GameShelf</string>
+<key>CFBundleIconFile</key><string>GameShelf</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>27.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.games</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDocumentsFolderUsageDescription</key><string>Your games and their Wine setup are stored in the same folder as Game Shelf. It needs to open that folder to show and start them.</string>
+</dict></plist>
